@@ -10,8 +10,39 @@ const modalBody = document.getElementById('modal-body');
 const modalTitle = document.getElementById('modal-title');
 const modalClose = document.getElementById('modal-close');
 const search = document.getElementById('search');
+const btnOcorrencias = document.getElementById('btn-ocorrencias');
+const navLinks = document.querySelectorAll('.nav-list a');
+
+// Scrollspy: destaca o link do menu conforme a seção visível
+const sections = document.querySelectorAll('section[id]');
+
+function onScrollSpy(){
+  const scrollPos = window.scrollY + 120; // offset
+  sections.forEach(sec => {
+    const top = sec.offsetTop;
+    const bottom = top + sec.offsetHeight;
+    const id = sec.getAttribute('id');
+    const link = document.querySelector(`.nav-list a[href="#${id}"]`);
+    if(!link) return;
+    if(scrollPos >= top && scrollPos < bottom){
+      link.classList.add('active');
+    } else {
+      link.classList.remove('active');
+    }
+  });
+}
+
+window.addEventListener('scroll', onScrollSpy);
+
+// Smooth behavior already provided by CSS `scroll-behavior: smooth`.
+navLinks.forEach(a => {
+  a.addEventListener('click', (e)=>{
+    // close mobile menus here if added
+  });
+});
 
 function renderList(items){
+  if(!listEl) return;
   listEl.innerHTML = '';
   if(items.length === 0){
     listEl.innerHTML = '<li class="incident">Nenhuma ocorrência encontrada.</li>';
@@ -37,6 +68,7 @@ function renderList(items){
 }
 
 function openModal(id){
+  if(!modal || !modalBody || !modalTitle) return;
   const it = incidents.find(x=>x.id===+id);
   if(!it) return;
   modalTitle.textContent = it.title;
@@ -46,21 +78,41 @@ function openModal(id){
 }
 
 function closeModal(){
+  if(!modal) return;
   modal.classList.add('hidden');
   modal.setAttribute('aria-hidden','true');
 }
 
 document.addEventListener('click', (e)=>{
-  if(e.target.matches('[data-id]')){
+  if(e.target && e.target.matches && e.target.matches('[data-id]')){
     openModal(e.target.getAttribute('data-id'));
   }
   if(e.target === modalClose) closeModal();
 });
 
-search.addEventListener('input', (e)=>{
-  const q = e.target.value.toLowerCase().trim();
-  renderList(incidents.filter(i=>i.title.toLowerCase().includes(q) || i.location.toLowerCase().includes(q)));
-});
+if(search){
+  search.addEventListener('input', (e)=>{
+    const q = e.target.value.toLowerCase().trim();
+    renderList(incidents.filter(i=>i.title.toLowerCase().includes(q) || i.location.toLowerCase().includes(q)));
+  });
+}
 
-// Inicializa
-renderList(incidents);
+if(btnOcorrencias){
+  btnOcorrencias.addEventListener('click', ()=>{
+    // se a lista existir, renderiza e foca; caso contrário, mostra modal com comunicado
+    if(listEl){
+      renderList(incidents);
+      listEl.scrollIntoView({behavior:'smooth'});
+    } else if(modal){
+      modalTitle.textContent = 'Comunicados';
+      modalBody.innerHTML = '<p>Não há uma seção de ocorrências nesta página. Em breve teremos mais detalhes.</p>';
+      modal.classList.remove('hidden');
+      modal.setAttribute('aria-hidden','false');
+    }
+  });
+}
+
+// Inicializa somente se a lista estiver presente
+if(listEl) renderList(incidents);
+
+// NOTE: handlers de equipamento foram movidos para js/equipamento.js

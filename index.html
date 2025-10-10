@@ -1,54 +1,72 @@
 <!doctype html>
 <html lang="pt-BR">
-<head>
+  <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Polícia - RioRise</title>
+  <title>Polícia Federal - Servidor 11</title>
   <link rel="stylesheet" href="css/style.css">
+  <!-- Font Awesome CDN (free icons) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
       <div class="brand">
-        <img src="" alt="RioRise Polícia" class="logo" />
-        <h1>Polícia - RioRise</h1>
+        <div class="logo" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></div>
+        <h1>Polícia Federal - Servidor 11</h1>
       </div>
       <nav class="main-nav">
-        <button id="btn-report" class="btn">Reportar Ocorrência</button>
-        <button id="btn-login" class="btn btn-alt">Entrar</button>
+        <ul class="nav-list">
+          <li><a href="#servico">Serviço</a></li>
+          <li><a href="equipamento.html">Equipamento</a></li>
+          <li><a href="#codigo">Código Penal</a></li>
+          <li><a href="#comandos">Comandos</a></li>
+          <li><a href="#biblia">Bíblia RP</a></li>
+        </ul>
       </nav>
     </div>
   </header>
 
-  <main class="container main-grid">
-    <section class="panel incidents-panel">
-      <div class="panel-header">
-        <h2>Ocorrências Ativas</h2>
-        <input id="search" type="search" placeholder="Pesquisar ocorrências...">
-      </div>
-      <ul id="incidents-list" class="incidents-list">
-        <!-- Lista renderizada por JS -->
-      </ul>
-    </section>
-
-    <aside class="panel stats-panel">
-      <h3>Estatísticas</h3>
-      <div class="stats">
-        <div class="stat">
-          <span class="stat-value" id="stat-online">12</span>
-          <span class="stat-label">Policiais Online</span>
-        </div>
-        <div class="stat">
-          <span class="stat-value" id="stat-incidents">5</span>
-          <span class="stat-label">Ocorrências Ativas</span>
+  <main class="hero">
+    <div class="container hero-inner">
+      <div class="hero-content">
+  <h2>Bem-vindo à Polícia Federal Rio Rise</h2>
+  <p class="lead">Esta é a página informativa da Polícia Federal do Servidor 11. Aqui você encontrará atualizações, comunicados e contatos oficiais da corporação dentro do servidor.</p>
+        <div class="hero-cta">
+          <button id="btn-ocorrencias" class="btn">Ver Comunicados</button>
+          <button id="btn-sobre" class="btn">Saber Mais</button>
         </div>
       </div>
-      <div class="quick-links">
-        <button class="btn btn-block">Base de Dados</button>
-        <button class="btn btn-block">Relatórios</button>
+      <div class="hero-visual">
+        <div class="card">
+          <h4>Último comunicado</h4>
+          <p>Operação conjunta de segurança pública realizada ontem às 22h. Resultados consolidados em relatório.</p>
+          <small class="muted">Publicado há 2 horas</small>
+        </div>
       </div>
-    </aside>
+    </div>
   </main>
+
+  <section id="servico" class="container info-section">
+    <h3>Serviço</h3>
+    <p>Informações sobre horários, escalas e procedimentos padrão do serviço policial no servidor.</p>
+  </section>
+
+
+  <section id="codigo" class="container info-section">
+    <h3>Código Penal</h3>
+    <p>Tabelas e descrições das infrações e punições aplicáveis dentro do RP.</p>
+  </section>
+
+  <section id="comandos" class="container info-section">
+    <h3>Comandos</h3>
+    <p>Comandos utilizados pela corporação (chat, rádio, dispatch) e atalhos úteis.</p>
+  </section>
+
+  <section id="biblia" class="container info-section">
+    <h3>Bíblia RP</h3>
+    <p>Regras de roleplay, conduta, e orientações para interações em situações de jogo.</p>
+  </section>
 
   <!-- Modal de detalhar ocorrência / report -->
   <div id="modal" class="modal hidden" role="dialog" aria-hidden="true">
@@ -63,7 +81,7 @@
 
   <footer class="site-footer">
     <div class="container">
-      <small>© RioRise - Sistema de Polícia</small>
+      <small>© Polícia Federal - Servidor 11</small>
     </div>
   </footer>
 

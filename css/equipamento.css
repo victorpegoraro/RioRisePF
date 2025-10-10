@@ -1,0 +1,27 @@
+/* Estilos específicos para a página de equipamentos */
+:root{--bg:#0f1724;--panel:#0b1220;--police-yellow:#ffd166;--muted:#94a3b8;--text:#e6eef8}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Segoe UI,Segoe,Roboto,Arial;background:linear-gradient(180deg,#071022 0%,var(--bg) 100%);color:var(--text);min-height:100vh}
+.container{max-width:1100px;margin:0 auto;padding:16px}
+.site-header{background:rgba(4,8,14,0.6);backdrop-filter:blur(6px);border-bottom:1px solid rgba(255,255,255,0.03)}
+.header-inner{display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;gap:12px;align-items:center}
+.logo i{font-size:22px;color:var(--police-yellow)}
+
+.equip-section{padding:28px 0}
+.equip-section h2{font-size:26px;margin:0 0 6px}
+.equip-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:12px}
+.equip-card{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:14px;border-radius:10px;border:1px solid rgba(255,255,255,0.03)}
+.equip-card h5{margin:0 0 8px;font-weight:800;letter-spacing:0.6px}
+.equip-card.highlight{border-left:4px solid var(--police-yellow);background:linear-gradient(90deg,rgba(255,209,102,0.03),transparent)}
+.equip-actions{margin-top:16px;display:flex;gap:8px}
+.btn{background:var(--police-yellow);color:#052;border:none;padding:8px 12px;border-radius:8px;cursor:pointer;font-weight:700}
+.muted{color:var(--muted)}
+
+.equip-list{list-style:none;padding:0;margin:6px 0 0}
+.equip-list li{display:flex;align-items:flex-start;gap:8px;padding:6px 0;border-bottom:1px dashed rgba(255,255,255,0.02)}
+.equip-list li:last-child{border-bottom:0}
+.equip-list .dot{width:22px;height:22px;display:inline-flex;align-items:center;justify-content:center;background:transparent;border-radius:50%;color:var(--police-yellow);font-weight:800}
+.equip-list .text{flex:1}
+
+@media(max-width:700px){.header-inner{flex-direction:column;align-items:flex-start;gap:10px}}

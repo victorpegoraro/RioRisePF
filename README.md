@@ -1,6 +1,6 @@
-# Polícia - RioRise (Site)
+# Polícia Federal - Servidor 11 (Site)
 
-Página inicial do painel / site da Polícia do servidor RioRise. Implementação inicial com HTML/CSS/JS puro.
+Página informativa da Polícia Federal do Servidor 11. Implementação inicial com HTML/CSS/JS puro. Esta versão é uma landing page com seções informativas e navegação interna.
 
 Como abrir
 - Abra `index.html` no navegador ou rode um servidor estático (recomendado para evitar bloqueios de CORS ao carregar assets).
@@ -12,6 +12,6 @@ python -m http.server 8000
 ```
 
 Próximos passos sugeridos
-- Integrar com backend (Node/Express ou PHP) para autenticação (Steam/Discord) e CRUD de ocorrências.
-- Implementar paginação, filtros avançados e painel para staff.
-- Criar componentes de UI mais robustos com React/Vue se desejar escalar a interface.
+- Preencher conteúdo real nas seções (Serviço, Equipamento, Código Penal, Comandos, Bíblia RP).
+- Integrar com backend (Node/Express ou PHP) para autenticação (Steam/Discord) e CRUD quando for necessário.
+- Implementar menu responsivo (hamburger) e área de staff com login.
