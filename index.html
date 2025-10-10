@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Polícia - RioRise</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="" alt="RioRise Polícia" class="logo" />
+        <h1>Polícia - RioRise</h1>
+      </div>
+      <nav class="main-nav">
+        <button id="btn-report" class="btn">Reportar Ocorrência</button>
+        <button id="btn-login" class="btn btn-alt">Entrar</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-grid">
+    <section class="panel incidents-panel">
+      <div class="panel-header">
+        <h2>Ocorrências Ativas</h2>
+        <input id="search" type="search" placeholder="Pesquisar ocorrências...">
+      </div>
+      <ul id="incidents-list" class="incidents-list">
+        <!-- Lista renderizada por JS -->
+      </ul>
+    </section>
+
+    <aside class="panel stats-panel">
+      <h3>Estatísticas</h3>
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-value" id="stat-online">12</span>
+          <span class="stat-label">Policiais Online</span>
+        </div>
+        <div class="stat">
+          <span class="stat-value" id="stat-incidents">5</span>
+          <span class="stat-label">Ocorrências Ativas</span>
+        </div>
+      </div>
+      <div class="quick-links">
+        <button class="btn btn-block">Base de Dados</button>
+        <button class="btn btn-block">Relatórios</button>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Modal de detalhar ocorrência / report -->
+  <div id="modal" class="modal hidden" role="dialog" aria-hidden="true">
+    <div class="modal-content">
+      <button id="modal-close" class="modal-close" aria-label="Fechar">×</button>
+      <h3 id="modal-title">Detalhes da Ocorrência</h3>
+      <div id="modal-body">
+        <!-- Conteúdo dinâmico -->
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© RioRise - Sistema de Polícia</small>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
