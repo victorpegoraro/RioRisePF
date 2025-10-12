@@ -262,27 +262,44 @@
 
 /* Responsivo */
 @media (max-width: 768px) {
+  body, html {
+    overflow-x: hidden;
+    max-width: 100vw;
+  }
+
   .biblia-section {
-    padding: 32px 16px;
+    padding: 32px 12px;
+    width: 100%;
+    max-width: 100vw;
+    overflow-x: hidden;
   }
 
   .page-header h2 {
     font-size: 28px;
+    word-wrap: break-word;
   }
 
   .info-box {
     flex-direction: column;
     gap: 12px;
+    width: 100%;
+    max-width: 100%;
   }
 
   .info-icon {
     font-size: 28px;
   }
 
+  .document-container {
+    width: 100%;
+    max-width: 100%;
+  }
+
   .document-header {
     flex-direction: column;
     text-align: center;
     gap: 16px;
+    width: 100%;
   }
 
   .doc-info h3 {
@@ -300,10 +317,13 @@
   .tips-grid {
     grid-template-columns: 1fr;
     gap: 16px;
+    width: 100%;
   }
 
   .tip-card {
     padding: 20px;
+    width: 100%;
+    max-width: 100%;
   }
 
   .tip-icon {

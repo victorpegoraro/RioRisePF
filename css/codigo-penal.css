@@ -211,18 +211,47 @@
 
 /* Responsivo */
 @media (max-width: 768px) {
+  body, html {
+    overflow-x: hidden;
+    max-width: 100vw;
+  }
+
+  .codigo-section {
+    width: 100%;
+    max-width: 100vw;
+    overflow-x: hidden;
+  }
+
   .crimes-grid {
     grid-template-columns: 1fr;
+    width: 100%;
+  }
+
+  .crime-card {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .crime-category {
+    width: 100%;
+    max-width: 100%;
   }
 
   .category-header {
     flex-direction: column;
     align-items: flex-start;
     gap: 8px;
+    width: 100%;
   }
 
   .page-header h2 {
     font-size: 24px;
+    word-wrap: break-word;
+  }
+
+  .search-container {
+    max-width: 100%;
+    padding: 0 12px;
   }
 }
 
