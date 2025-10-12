@@ -8,77 +8,206 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <div class="brand">
-        <div class="logo"><i class="fa-solid fa-shield-halved"></i></div>
-        <h1>Polícia Federal - Servidor 11</h1>
-      </div>
-      <nav class="main-nav">
-        <ul class="nav-list">
-          <li><a href="index.html">Início</a></li>
-          <li><a href="equipamento.html" class="active">Equipamento</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+<body data-page="equipamento">
+  <!-- Navbar será carregada aqui dinamicamente -->
 
   <main class="container">
     <section class="equip-section">
-      <h2>⚠️ REGRAS DO ARSENA ⚠️</h2>
-      <p class="muted">Referência de permissões por cargo</p>
+      <div class="page-header">
+        <h2>🔫 Regras do Arsenal</h2>
+        <p class="subtitle">Referência de permissões e equipamentos por cargo da corporação</p>
+      </div>
 
-      <div class="equip-grid">
-        <div class="equip-card">
-          <h5>GUARDA MUNICIPAL</h5>
-          <ul class="equip-list">
-            <li><span class="dot">🔵</span><span class="text">Cacetete</span></li>
-            <li><span class="dot">🔵</span><span class="text">Colete a Prova de Balas</span></li>
-            <li><span class="dot">🔵</span><span class="text">Desert</span><small class="muted"> (apenas em casos de QRR ou carregamento eb)</small></li>
-          </ul>
-        </div>
-
-        <div class="equip-card">
-          <h5>AGENTE</h5>
-          <ul class="equip-list">
-            <li><span class="dot">🔵</span><span class="text">Cacetete</span></li>
-            <li><span class="dot">🔵</span><span class="text">Colete a Prova de Balas</span></li>
-            <li><span class="dot">🔵</span><span class="text">Desert</span></li>
-            <li><span class="dot">🔵</span><span class="text">MP5</span><small class="muted"> (só em caso de QRR ou carregamento eb)</small></li>
-          </ul>
-        </div>
-
-        <div class="equip-card">
-          <h5>TÁTICO</h5>
-          <ul class="equip-list">
-            <li><span class="dot">🔵</span><span class="text">Cacetete</span></li>
-            <li><span class="dot">🔵</span><span class="text">Colete a Prova de Balas</span></li>
-            <li><span class="dot">🔵</span><span class="text">Desert</span></li>
-            <li><span class="dot">🔵</span><span class="text">Taser</span></li>
-            <li><span class="dot">🔵</span><span class="text">Shotgun</span></li>
-          </ul>
-        </div>
-
-        <div class="equip-card">
-          <h5>ESCRIVÃO</h5>
-          <ul class="equip-list">
-            <li><span class="dot">🔵</span><span class="text">Cacetete</span></li>
-            <li><span class="dot">🔵</span><span class="text">Colete a Prova de Balas</span></li>
-            <li><span class="dot">🔵</span><span class="text">Desert</span></li>
-            <li><span class="dot">🔵</span><span class="text">Taser</span></li>
-            <li><span class="dot">🔵</span><span class="text">MP5</span></li>
-            <li><span class="dot">🔵</span><span class="text">Shotgun</span></li>
-          </ul>
-        </div>
-
-        <div class="equip-card highlight">
-          <h5>DELEGADOS E CHEFE DE POLÍCIA</h5>
-          <p><span class="dot">🔵</span><span class="text">Acesso a todas as armas</span></p>
+      <!-- Alerta importante -->
+      <div class="alert-box">
+        <div class="alert-icon">⚠️</div>
+        <div class="alert-content">
+          <h3>Atenção</h3>
+          <p>O uso inadequado de armamento pode resultar em <strong>punições graves</strong>. Consulte sempre seu superior em caso de dúvidas.</p>
         </div>
       </div>
 
-      <!-- ações removidas conforme solicitado -->
+      <div class="equip-grid">
+        <!-- Guarda Municipal -->
+        <div class="equip-card rank-1">
+          <div class="card-header">
+            <div class="rank-badge rank-1-badge">
+              <i class="fa-solid fa-shield"></i>
+              <span>Rank 1</span>
+            </div>
+            <h3>Guarda Municipal</h3>
+          </div>
+          <ul class="equip-list">
+            <li>
+              <div class="equip-icon">🔹</div>
+              <div class="equip-info">
+                <span class="equip-name">Cacetete</span>
+              </div>
+            </li>
+            <li>
+              <div class="equip-icon">🔹</div>
+              <div class="equip-info">
+                <span class="equip-name">Colete à Prova de Balas</span>
+              </div>
+            </li>
+            <li>
+              <div class="equip-icon">🔹</div>
+              <div class="equip-info">
+                <span class="equip-name">Desert</span>
+                <span class="equip-restriction">Apenas em QRR ou carregamento EB</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Agente -->
+        <div class="equip-card rank-2">
+          <div class="card-header">
+            <div class="rank-badge rank-2-badge">
+              <i class="fa-solid fa-shield"></i>
+              <span>Rank 2</span>
+            </div>
+            <h3>Agente</h3>
+          </div>
+          <ul class="equip-list">
+            <li>
+              <div class="equip-icon">🔹</div>
+              <div class="equip-info">
+                <span class="equip-name">Cacetete</span>
+              </div>
+            </li>
+            <li>
+              <div class="equip-icon">🔹</div>
+              <div class="equip-info">
+                <span class="equip-name">Colete à Prova de Balas</span>
+              </div>
+            </li>
+            <li>
+              <div class="equip-icon">🔹</div>
+              <div class="equip-info">
+                <span class="equip-name">Desert</span>
+              </div>
+            </li>
+            <li>
+              <div class="equip-icon">🔹</div>
+              <div class="equip-info">
+                <span class="equip-name">MP5</span>
+                <span class="equip-restriction">Apenas em QRR ou carregamento EB</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Tático -->
+        <div class="equip-card rank-3">
+          <div class="card-header">
+            <div class="rank-badge rank-3-badge">
+              <i class="fa-solid fa-shield-halved"></i>
+              <span>Rank 3</span>
+            </div>
+            <h3>Tático</h3>
+          </div>
+          <ul class="equip-list">
+            <li>
+              <div class="equip-icon">🔹</div>
+              <div class="equip-info">
+                <span class="equip-name">Cacetete</span>
+              </div>
+            </li>
+            <li>
+              <div class="equip-icon">🔹</div>
+              <div class="equip-info">
+                <span class="equip-name">Colete à Prova de Balas</span>
+              </div>
+            </li>
+            <li>
+              <div class="equip-icon">🔹</div>
+              <div class="equip-info">
+                <span class="equip-name">Desert</span>
+              </div>
+            </li>
+            <li>
+              <div class="equip-icon">⚡</div>
+              <div class="equip-info">
+                <span class="equip-name">Taser</span>
+              </div>
+            </li>
+            <li>
+              <div class="equip-icon">💥</div>
+              <div class="equip-info">
+                <span class="equip-name">Shotgun</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Escrivão -->
+        <div class="equip-card rank-4">
+          <div class="card-header">
+            <div class="rank-badge rank-4-badge">
+              <i class="fa-solid fa-user-tie"></i>
+              <span>Rank 4</span>
+            </div>
+            <h3>Escrivão</h3>
+          </div>
+          <ul class="equip-list">
+            <li>
+              <div class="equip-icon">🔹</div>
+              <div class="equip-info">
+                <span class="equip-name">Cacetete</span>
+              </div>
+            </li>
+            <li>
+              <div class="equip-icon">🔹</div>
+              <div class="equip-info">
+                <span class="equip-name">Colete à Prova de Balas</span>
+              </div>
+            </li>
+            <li>
+              <div class="equip-icon">🔹</div>
+              <div class="equip-info">
+                <span class="equip-name">Desert</span>
+              </div>
+            </li>
+            <li>
+              <div class="equip-icon">⚡</div>
+              <div class="equip-info">
+                <span class="equip-name">Taser</span>
+              </div>
+            </li>
+            <li>
+              <div class="equip-icon">🔹</div>
+              <div class="equip-info">
+                <span class="equip-name">MP5</span>
+              </div>
+            </li>
+            <li>
+              <div class="equip-icon">💥</div>
+              <div class="equip-info">
+                <span class="equip-name">Shotgun</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Delegados e Chefe -->
+        <div class="equip-card rank-5 highlight">
+          <div class="card-header">
+            <div class="rank-badge rank-5-badge">
+              <i class="fa-solid fa-star"></i>
+              <span>Rank 5+</span>
+            </div>
+            <h3>Delegados e Chefe de Polícia</h3>
+          </div>
+          <div class="full-access">
+            <div class="access-icon">🔓</div>
+            <div class="access-text">
+              <h4>Acesso Completo ao Arsenal</h4>
+              <p>Todos os equipamentos e armamentos disponíveis sem restrições</p>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
@@ -86,6 +215,7 @@
     <div class="container">© Polícia Federal - Servidor 11</div>
   </footer>
 
-  <!-- equipamento.js removido; não há ações de imprimir/exportar nesta página -->
+  <script src="js/navbar.js"></script>
+  <script src="js/equipamento.js"></script>
 </body>
 </html>

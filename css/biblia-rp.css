@@ -1,0 +1,318 @@
+/* Estilos específicos para a página de Bíblia RP */
+
+.biblia-section {
+  padding: 48px 0;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Header da página */
+.page-header {
+  text-align: center;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.page-header::after {
+  content: '';
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, transparent, var(--police-yellow), transparent);
+  display: block;
+  margin: 16px auto 0;
+  border-radius: 2px;
+}
+
+.page-header h2 {
+  font-size: 36px;
+  margin: 0 0 8px;
+  background: linear-gradient(135deg, #fff 0%, var(--police-yellow) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.subtitle {
+  font-size: 15px;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* Info Box */
+.info-box {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  padding: 24px;
+  background: linear-gradient(135deg, rgba(14, 165, 164, 0.12) 0%, rgba(14, 165, 164, 0.03) 100%);
+  border-left: 4px solid var(--accent);
+  border-radius: 12px;
+  margin-bottom: 40px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.info-icon {
+  font-size: 36px;
+  min-width: 48px;
+  text-align: center;
+  filter: drop-shadow(0 2px 8px rgba(14, 165, 164, 0.3));
+}
+
+.info-content h3 {
+  margin: 0 0 8px;
+  font-size: 20px;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.info-content p {
+  margin: 0;
+  line-height: 1.7;
+  color: rgba(230, 238, 248, 0.95);
+}
+
+/* Container do Documento */
+.document-container {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0.01) 100%);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  margin-bottom: 48px;
+}
+
+/* Header do Documento */
+.document-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 24px;
+  background: linear-gradient(135deg, rgba(255, 209, 102, 0.08) 0%, rgba(255, 209, 102, 0.02) 100%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.doc-icon {
+  width: 56px;
+  height: 56px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, var(--police-yellow) 0%, #d9a84a 100%);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(255, 209, 102, 0.3);
+  flex-shrink: 0;
+}
+
+.doc-icon i {
+  font-size: 28px;
+  color: #0a1929;
+}
+
+.doc-info h3 {
+  margin: 0 0 6px;
+  font-size: 22px;
+  color: var(--text);
+  font-weight: 700;
+}
+
+.doc-meta {
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.doc-meta i {
+  font-size: 12px;
+}
+
+.separator {
+  color: rgba(255, 255, 255, 0.2);
+}
+
+/* Embed do Documento */
+.document-embed {
+  padding: 0;
+  background: #fff;
+  min-height: 600px;
+  position: relative;
+}
+
+.document-embed iframe {
+  display: block;
+  border: none;
+  background: #fff;
+}
+
+/* Footer do Documento */
+.document-footer {
+  padding: 20px 24px;
+  background: rgba(0, 0, 0, 0.2);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  text-align: center;
+}
+
+.external-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  background: linear-gradient(135deg, var(--accent) 0%, #0c8f8e 100%);
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  box-shadow: 0 2px 8px rgba(14, 165, 164, 0.3);
+  transition: all 0.2s ease;
+}
+
+.external-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(14, 165, 164, 0.4);
+}
+
+.external-link i {
+  font-size: 14px;
+}
+
+/* Seção de Dicas */
+.tips-section {
+  margin-top: 48px;
+}
+
+.tips-section h3 {
+  font-size: 24px;
+  margin: 0 0 24px;
+  color: var(--text);
+  font-weight: 700;
+  text-align: center;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.tip-card {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0.01) 100%);
+  padding: 24px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.tip-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(255, 209, 102, 0.3);
+  box-shadow: 0 8px 24px rgba(255, 209, 102, 0.12);
+}
+
+.tip-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+  filter: drop-shadow(0 2px 8px rgba(255, 209, 102, 0.3));
+}
+
+.tip-card h4 {
+  margin: 0 0 12px;
+  font-size: 18px;
+  color: var(--police-yellow);
+  font-weight: 700;
+}
+
+.tip-card p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: rgba(230, 238, 248, 0.85);
+}
+
+/* Animações */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.document-container {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.tip-card {
+  animation: fadeInUp 0.6s ease-out backwards;
+}
+
+.tip-card:nth-child(1) { animation-delay: 0.1s; }
+.tip-card:nth-child(2) { animation-delay: 0.2s; }
+.tip-card:nth-child(3) { animation-delay: 0.3s; }
+.tip-card:nth-child(4) { animation-delay: 0.4s; }
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .biblia-section {
+    padding: 32px 16px;
+  }
+
+  .page-header h2 {
+    font-size: 28px;
+  }
+
+  .info-box {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .info-icon {
+    font-size: 28px;
+  }
+
+  .document-header {
+    flex-direction: column;
+    text-align: center;
+    gap: 16px;
+  }
+
+  .doc-info h3 {
+    font-size: 19px;
+  }
+
+  .doc-meta {
+    justify-content: center;
+  }
+
+  .document-embed {
+    min-height: 400px;
+  }
+
+  .tips-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .tip-card {
+    padding: 20px;
+  }
+
+  .tip-icon {
+    font-size: 40px;
+  }
+
+  .external-link {
+    font-size: 13px;
+    padding: 10px 16px;
+  }
+}
+

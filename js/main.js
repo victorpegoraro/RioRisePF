@@ -1,118 +1,82 @@
-const incidents = [
-  { id: 1, title: 'Assalto à mão armada', location: 'Centro', time: '5 min atrás', severity: 'Alta', description: 'Relato de assalto com arma de fogo em frente ao banco.' },
-  { id: 2, title: 'Acidente de via', location: 'Avenida Principal', time: '12 min atrás', severity: 'Média', description: 'Acidente com dois veículos, sem vítimas graves.' },
-  { id: 3, title: 'Distúrbio em bar', location: 'Bairros Altos', time: '20 min atrás', severity: 'Baixa', description: 'Briga entre frequentadores, possível lesão leve.' }
-];
+// Scripts para a página principal com animações modernas
+document.addEventListener('DOMContentLoaded', () => {
+  
+  // Animação de entrada para cards de regras
+  const regraCards = document.querySelectorAll('.regra-card');
+  const regraItems = document.querySelectorAll('.regra-item');
+  const capituloDivider = document.querySelector('.capitulo-divider');
+  
+  // Configuração do Intersection Observer com threshold ajustável
+  const observerOptions = {
+    threshold: 0.1,
+    rootMargin: '0px 0px -50px 0px'
+  };
 
-const listEl = document.getElementById('incidents-list');
-const modal = document.getElementById('modal');
-const modalBody = document.getElementById('modal-body');
-const modalTitle = document.getElementById('modal-title');
-const modalClose = document.getElementById('modal-close');
-const search = document.getElementById('search');
-const btnOcorrencias = document.getElementById('btn-ocorrencias');
-const navLinks = document.querySelectorAll('.nav-list a');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      if(entry.isIntersecting){
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+        entry.target.classList.add('animated');
+      }
+    });
+  }, observerOptions);
 
-// Scrollspy: destaca o link do menu conforme a seção visível
-const sections = document.querySelectorAll('section[id]');
+  // Aplica estado inicial e observa elementos
+  const animateElement = (element, delay = 0) => {
+    element.style.opacity = '0';
+    element.style.transform = 'translateY(30px)';
+    element.style.transition = `all 0.6s cubic-bezier(0.4, 0, 0.2, 1) ${delay}ms`;
+    observer.observe(element);
+  };
 
-function onScrollSpy(){
-  const scrollPos = window.scrollY + 120; // offset
-  sections.forEach(sec => {
-    const top = sec.offsetTop;
-    const bottom = top + sec.offsetHeight;
-    const id = sec.getAttribute('id');
-    const link = document.querySelector(`.nav-list a[href="#${id}"]`);
-    if(!link) return;
-    if(scrollPos >= top && scrollPos < bottom){
-      link.classList.add('active');
-    } else {
-      link.classList.remove('active');
-    }
+  // Anima cards de destaque
+  regraCards.forEach((card, index) => {
+    animateElement(card, index * 100);
   });
-}
 
-window.addEventListener('scroll', onScrollSpy);
+  // Anima divisor de capítulo
+  if(capituloDivider){
+    animateElement(capituloDivider, 200);
+  }
 
-// Smooth behavior already provided by CSS `scroll-behavior: smooth`.
-navLinks.forEach(a => {
-  a.addEventListener('click', (e)=>{
-    // close mobile menus here if added
+  // Anima itens de regras com delay escalonado
+  regraItems.forEach((item, index) => {
+    animateElement(item, index * 80);
+  });
+
+  // Efeito parallax suave no hero
+  const hero = document.querySelector('.hero');
+  if(hero){
+    window.addEventListener('scroll', () => {
+      const scrolled = window.pageYOffset;
+      const heroOffset = scrolled * 0.4;
+      hero.style.transform = `translateY(${heroOffset}px)`;
+    });
+  }
+
+  // Animação de brilho nos badges ao passar o mouse
+  const badges = document.querySelectorAll('.badge-sancao');
+  badges.forEach(badge => {
+    badge.addEventListener('mouseenter', function() {
+      this.style.transform = 'translateY(-3px) scale(1.05)';
+    });
+    badge.addEventListener('mouseleave', function() {
+      this.style.transform = 'translateY(0) scale(1)';
+    });
+  });
+
+  // Smooth scroll aprimorado para links internos
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      e.preventDefault();
+      const target = document.querySelector(this.getAttribute('href'));
+      if(target){
+        target.scrollIntoView({
+          behavior: 'smooth',
+          block: 'start'
+        });
+      }
+    });
   });
 });
-
-function renderList(items){
-  if(!listEl) return;
-  listEl.innerHTML = '';
-  if(items.length === 0){
-    listEl.innerHTML = '<li class="incident">Nenhuma ocorrência encontrada.</li>';
-    return;
-  }
-  items.forEach(it => {
-    const li = document.createElement('li');
-    li.className = 'incident';
-    li.innerHTML = `
-      <div class="meta">
-        <div class="badge">${it.severity}</div>
-        <div>
-          <strong>${it.title}</strong><br>
-          <small class="muted">${it.location} · ${it.time}</small>
-        </div>
-      </div>
-      <div>
-        <button class="btn" data-id="${it.id}">Ver</button>
-      </div>
-    `;
-    listEl.appendChild(li);
-  });
-}
-
-function openModal(id){
-  if(!modal || !modalBody || !modalTitle) return;
-  const it = incidents.find(x=>x.id===+id);
-  if(!it) return;
-  modalTitle.textContent = it.title;
-  modalBody.innerHTML = `<p><strong>Local:</strong> ${it.location}</p><p><strong>Relato:</strong> ${it.description}</p>`;
-  modal.classList.remove('hidden');
-  modal.setAttribute('aria-hidden','false');
-}
-
-function closeModal(){
-  if(!modal) return;
-  modal.classList.add('hidden');
-  modal.setAttribute('aria-hidden','true');
-}
-
-document.addEventListener('click', (e)=>{
-  if(e.target && e.target.matches && e.target.matches('[data-id]')){
-    openModal(e.target.getAttribute('data-id'));
-  }
-  if(e.target === modalClose) closeModal();
-});
-
-if(search){
-  search.addEventListener('input', (e)=>{
-    const q = e.target.value.toLowerCase().trim();
-    renderList(incidents.filter(i=>i.title.toLowerCase().includes(q) || i.location.toLowerCase().includes(q)));
-  });
-}
-
-if(btnOcorrencias){
-  btnOcorrencias.addEventListener('click', ()=>{
-    // se a lista existir, renderiza e foca; caso contrário, mostra modal com comunicado
-    if(listEl){
-      renderList(incidents);
-      listEl.scrollIntoView({behavior:'smooth'});
-    } else if(modal){
-      modalTitle.textContent = 'Comunicados';
-      modalBody.innerHTML = '<p>Não há uma seção de ocorrências nesta página. Em breve teremos mais detalhes.</p>';
-      modal.classList.remove('hidden');
-      modal.setAttribute('aria-hidden','false');
-    }
-  });
-}
-
-// Inicializa somente se a lista estiver presente
-if(listEl) renderList(incidents);
-
-// NOTE: handlers de equipamento foram movidos para js/equipamento.js

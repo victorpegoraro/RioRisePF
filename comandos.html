@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Comandos - Polícia Federal Servidor 11</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/comandos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body data-page="comandos">
+  <!-- Navbar será carregada aqui dinamicamente -->
+
+  <main class="container">
+    <section class="comandos-section">
+      <div class="page-header">
+        <h2>💻 Comandos da Polícia Federal</h2>
+        <p class="muted">Referência completa de comandos e atalhos do servidor</p>
+        <div class="search-container">
+          <i class="fa-solid fa-terminal"></i>
+          <input type="text" id="search-comandos" placeholder="Buscar comando... (ex: /arrest, /wanted)" />
+        </div>
+      </div>
+
+      <!-- Informação importante -->
+      <div class="info-box">
+        <div class="info-icon">ℹ️</div>
+        <div class="info-content">
+          <h3>Menu de Interação</h3>
+          <p>A maioria das funções da corporação podem ser usadas através do <strong>menu de interação</strong>, que é aberto <strong>pressionando por um tempo em um jogador</strong>. Isso elimina a necessidade de digitar comandos.</p>
+        </div>
+      </div>
+
+      <div class="comandos-header-section">
+        <h3>📋 Comandos Alternativos</h3>
+        <p class="subtitle">Use estes comandos quando o menu de interação não estiver disponível</p>
+      </div>
+
+      <!-- Comandos Básicos -->
+      <div class="comando-category">
+        <div class="category-title">
+          <i class="fa-solid fa-user-shield"></i>
+          <h4>Comandos de Identificação</h4>
+        </div>
+        <div class="comandos-grid">
+          <div class="comando-card">
+            <div class="comando-header">
+              <code class="comando-syntax">/ide [ID]</code>
+              <span class="badge-req">Básico</span>
+            </div>
+            <p class="comando-desc">Mostrar seu ID ao jogador especificado</p>
+            <div class="comando-example">
+              <span class="example-label">Exemplo:</span>
+              <code>/ide 5</code>
+            </div>
+          </div>
+
+          <div class="comando-card">
+            <div class="comando-header">
+              <code class="comando-syntax">/wanted</code>
+              <span class="badge-req">Básico</span>
+            </div>
+            <p class="comando-desc">Exibir lista de jogadores procurados no servidor</p>
+            <div class="comando-example">
+              <span class="example-label">Exemplo:</span>
+              <code>/wanted</code>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Comandos de Prisão -->
+      <div class="comando-category">
+        <div class="category-title">
+          <i class="fa-solid fa-handcuffs"></i>
+          <h4>Comandos de Prisão e Contenção</h4>
+        </div>
+        <div class="comandos-grid">
+          <div class="comando-card">
+            <div class="comando-header">
+              <code class="comando-syntax">/su [ID] [Estrelas] [Motivo]</code>
+              <span class="badge-req">Policial</span>
+            </div>
+            <p class="comando-desc">Colocar jogador como procurado (adicionar estrelas de nível de crime)</p>
+            <div class="comando-example">
+              <span class="example-label">Exemplo:</span>
+              <code>/su 8 3 Roubo de Veículo</code>
+            </div>
+          </div>
+
+          <div class="comando-card">
+            <div class="comando-header">
+              <code class="comando-syntax">/cuff [ID]</code>
+              <span class="badge-req">Policial</span>
+            </div>
+            <p class="comando-desc">Algemar jogador (somente após atordoar com taser)</p>
+            <div class="comando-example">
+              <span class="example-label">Exemplo:</span>
+              <code>/cuff 12</code>
+            </div>
+            <div class="comando-note">
+              <i class="fa-solid fa-circle-info"></i>
+              <span>Requer que o jogador esteja atordoado</span>
+            </div>
+          </div>
+
+          <div class="comando-card">
+            <div class="comando-header">
+              <code class="comando-syntax">/uncuff [ID]</code>
+              <span class="badge-req">Policial</span>
+            </div>
+            <p class="comando-desc">Remover algemas do jogador</p>
+            <div class="comando-example">
+              <span class="example-label">Exemplo:</span>
+              <code>/uncuff 12</code>
+            </div>
+          </div>
+
+          <div class="comando-card">
+            <div class="comando-header">
+              <code class="comando-syntax">/clear [ID]</code>
+              <span class="badge-req">Policial</span>
+            </div>
+            <p class="comando-desc">Remover status de procurado do jogador</p>
+            <div class="comando-example">
+              <span class="example-label">Exemplo:</span>
+              <code>/clear 15</code>
+            </div>
+          </div>
+
+          <div class="comando-card">
+            <div class="comando-header">
+              <code class="comando-syntax">/follow [ID]</code>
+              <span class="badge-req">Policial</span>
+            </div>
+            <p class="comando-desc">Guiar jogador algemado (ele te seguirá automaticamente)</p>
+            <div class="comando-example">
+              <span class="example-label">Exemplo:</span>
+              <code>/follow 20</code>
+            </div>
+            <div class="comando-note">
+              <i class="fa-solid fa-circle-info"></i>
+              <span>Jogador deve estar algemado</span>
+            </div>
+          </div>
+
+          <div class="comando-card">
+            <div class="comando-header">
+              <code class="comando-syntax">/stay</code>
+              <span class="badge-req">Policial</span>
+            </div>
+            <p class="comando-desc">Terminar guia do jogador algemado</p>
+            <div class="comando-example">
+              <span class="example-label">Exemplo:</span>
+              <code>/stay</code>
+            </div>
+          </div>
+
+          <div class="comando-card">
+            <div class="comando-header">
+              <code class="comando-syntax">/put [ID]</code>
+              <span class="badge-req">Policial</span>
+            </div>
+            <p class="comando-desc">Colocar jogador à força no veículo de serviço</p>
+            <div class="comando-example">
+              <span class="example-label">Exemplo:</span>
+              <code>/put 18</code>
+            </div>
+            <div class="comando-note">
+              <i class="fa-solid fa-circle-info"></i>
+              <span>Requer veículo de serviço</span>
+            </div>
+          </div>
+
+          <div class="comando-card">
+            <div class="comando-header">
+              <code class="comando-syntax">/arrest [ID]</code>
+              <span class="badge-req">Policial</span>
+            </div>
+            <p class="comando-desc">Prender jogador (somente dentro da prisão)</p>
+            <div class="comando-example">
+              <span class="example-label">Exemplo:</span>
+              <code>/arrest 25</code>
+            </div>
+            <div class="comando-note">
+              <i class="fa-solid fa-circle-info"></i>
+              <span>Deve estar na área da prisão</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Comandos Administrativos -->
+      <div class="comando-category">
+        <div class="category-title">
+          <i class="fa-solid fa-gavel"></i>
+          <h4>Comandos Administrativos</h4>
+        </div>
+        <div class="comandos-grid">
+          <div class="comando-card">
+            <div class="comando-header">
+              <code class="comando-syntax">/revokelic [ID]</code>
+              <span class="badge-req">Autoridade</span>
+            </div>
+            <p class="comando-desc">Revogar licença do jogador (direção, porte de armas, etc)</p>
+            <div class="comando-example">
+              <span class="example-label">Exemplo:</span>
+              <code>/revokelic 7</code>
+            </div>
+          </div>
+
+          <div class="comando-card">
+            <div class="comando-header">
+              <code class="comando-syntax">/ticket [ID] [Valor]</code>
+              <span class="badge-req">Policial</span>
+            </div>
+            <p class="comando-desc">Aplicar multa ao jogador</p>
+            <div class="comando-example">
+              <span class="example-label">Exemplo:</span>
+              <code>/ticket 10 5000</code>
+            </div>
+          </div>
+
+          <div class="comando-card">
+            <div class="comando-header">
+              <code class="comando-syntax">/pullmask [ID]</code>
+              <span class="badge-req">Policial</span>
+            </div>
+            <p class="comando-desc">Remover máscara do jogador procurado</p>
+            <div class="comando-example">
+              <span class="example-label">Exemplo:</span>
+              <code>/pullmask 14</code>
+            </div>
+            <div class="comando-note">
+              <i class="fa-solid fa-circle-info"></i>
+              <span>Jogador deve estar procurado</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Comandos de Comunicação -->
+      <div class="comando-category">
+        <div class="category-title">
+          <i class="fa-solid fa-bullhorn"></i>
+          <h4>Comandos de Comunicação</h4>
+        </div>
+        <div class="comandos-grid">
+          <div class="comando-card">
+            <div class="comando-header">
+              <code class="comando-syntax">/proc [ID]</code>
+              <span class="badge-req">Veículo</span>
+            </div>
+            <p class="comando-desc">Aceitar chamada do jogador (requer veículo de serviço)</p>
+            <div class="comando-example">
+              <span class="example-label">Exemplo:</span>
+              <code>/proc 22</code>
+            </div>
+          </div>
+
+          <div class="comando-card">
+            <div class="comando-header">
+              <code class="comando-syntax">/m [Texto]</code>
+              <span class="badge-req">Veículo</span>
+            </div>
+            <p class="comando-desc">Usar megafone do veículo de serviço</p>
+            <div class="comando-example">
+              <span class="example-label">Exemplo:</span>
+              <code>/m Encoste o veículo!</code>
+            </div>
+            <div class="comando-note">
+              <i class="fa-solid fa-circle-info"></i>
+              <span>Requer veículo de serviço</span>
+            </div>
+          </div>
+
+          <div class="comando-card">
+            <div class="comando-header">
+              <code class="comando-syntax">/gov [Texto]</code>
+              <span class="badge-req">Rank 5+</span>
+            </div>
+            <p class="comando-desc">Enviar mensagens governamentais públicas</p>
+            <div class="comando-example">
+              <span class="example-label">Exemplo:</span>
+              <code>/gov Blitz na Avenida Principal</code>
+            </div>
+            <div class="comando-note">
+              <i class="fa-solid fa-star"></i>
+              <span>Requer rank 5 ou superior</span>
+            </div>
+          </div>
+
+          <div class="comando-card">
+            <div class="comando-header">
+              <code class="comando-syntax">/d [Texto]</code>
+              <span class="badge-req">Rank 3+</span>
+            </div>
+            <p class="comando-desc">Chat da corporação (departamento)</p>
+            <div class="comando-example">
+              <span class="example-label">Exemplo:</span>
+              <code>/d Preciso de apoio na Zona Sul</code>
+            </div>
+            <div class="comando-note">
+              <i class="fa-solid fa-star"></i>
+              <span>Requer rank 3 ou superior</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© Polícia Federal - Servidor 11</div>
+  </footer>
+
+  <script src="js/navbar.js"></script>
+  <script src="js/comandos.js"></script>
+</body>
+</html>
+

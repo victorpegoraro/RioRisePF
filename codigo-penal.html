@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Código Penal - Polícia Federal Servidor 11</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/codigo-penal.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body data-page="codigo">
+  <!-- Navbar será carregada aqui dinamicamente -->
+
+  <main class="container">
+    <section class="codigo-section">
+      <div class="page-header">
+        <h2>🚨 TABELA DE CRIMES 🚨</h2>
+        <p class="muted">Referência de infrações e punições do servidor</p>
+        <div class="search-container">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="search-crimes" placeholder="Buscar crime ou artigo..." />
+        </div>
+      </div>
+
+      <!-- Crimes de 1 Estrela -->
+      <div class="crime-category">
+        <div class="category-header">
+          <h3><span class="stars">⭐</span> Crimes de 1 Estrela</h3>
+          <span class="crime-count">3 crimes</span>
+        </div>
+        <div class="crimes-grid">
+          <div class="crime-card" data-severity="1">
+            <div class="crime-header">
+              <h4>TDF - Tentativa de Fuga</h4>
+              <span class="badge-severity severity-1">1 ⭐</span>
+            </div>
+            <p class="crime-article">Artigo 351</p>
+          </div>
+
+          <div class="crime-card" data-severity="1">
+            <div class="crime-header">
+              <h4>Ameaça</h4>
+              <span class="badge-severity severity-1">1 ⭐</span>
+            </div>
+            <p class="crime-article">Ameaça</p>
+          </div>
+
+          <div class="crime-card" data-severity="1">
+            <div class="crime-header">
+              <h4>AGV - Agressão Verbal</h4>
+              <span class="badge-severity severity-1">1 ⭐</span>
+            </div>
+            <p class="crime-article">Agressão Verbal</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Crimes de 2 Estrelas -->
+      <div class="crime-category">
+        <div class="category-header">
+          <h3><span class="stars">⭐⭐</span> Crimes de 2 Estrelas</h3>
+          <span class="crime-count">6 crimes</span>
+        </div>
+        <div class="crimes-grid">
+          <div class="crime-card" data-severity="2">
+            <div class="crime-header">
+              <h4>Agressão</h4>
+              <span class="badge-severity severity-2">2 ⭐</span>
+            </div>
+            <p class="crime-article">Artigo 129</p>
+          </div>
+
+          <div class="crime-card" data-severity="2">
+            <div class="crime-header">
+              <h4>IAR - Invasão de Área Restrita</h4>
+              <span class="badge-severity severity-2">2 ⭐</span>
+            </div>
+            <p class="crime-article">Invasão de Área Restrita</p>
+          </div>
+
+          <div class="crime-card" data-severity="2">
+            <div class="crime-header">
+              <h4>RDV - Roubo de Veículo</h4>
+              <span class="badge-severity severity-2">2 ⭐</span>
+            </div>
+            <p class="crime-article">Roubo de Veículo</p>
+          </div>
+
+          <div class="crime-card" data-severity="2">
+            <div class="crime-header">
+              <h4>MP - Multas Pendentes</h4>
+              <span class="badge-severity severity-2">2 ⭐</span>
+            </div>
+            <p class="crime-article">Multas Pendentes</p>
+          </div>
+
+          <div class="crime-card" data-severity="2">
+            <div class="crime-header">
+              <h4>IDP - Invasão de Propriedade</h4>
+              <span class="badge-severity severity-2">2 ⭐</span>
+            </div>
+            <p class="crime-article">Invasão de Propriedade</p>
+          </div>
+
+          <div class="crime-card" data-severity="2">
+            <div class="crime-header">
+              <h4>DPP - Dano Patrimônio Público ou Particular</h4>
+              <span class="badge-severity severity-2">2 ⭐</span>
+            </div>
+            <p class="crime-article">Dano ao Patrimônio</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Crimes de 3 Estrelas -->
+      <div class="crime-category">
+        <div class="category-header">
+          <h3><span class="stars">⭐⭐⭐</span> Crimes de 3 Estrelas</h3>
+          <span class="crime-count">6 crimes</span>
+        </div>
+        <div class="crimes-grid">
+          <div class="crime-card" data-severity="3">
+            <div class="crime-header">
+              <h4>DOP - Desobediência à Ordem Policial</h4>
+              <span class="badge-severity severity-3">3 ⭐</span>
+            </div>
+            <p class="crime-article">Artigo 330</p>
+          </div>
+
+          <div class="crime-card" data-severity="3">
+            <div class="crime-header">
+              <h4>DP - Direção Perigosa</h4>
+              <span class="badge-severity severity-3">3 ⭐</span>
+            </div>
+            <p class="crime-article">Direção Perigosa</p>
+          </div>
+
+          <div class="crime-card" data-severity="3">
+            <div class="crime-header">
+              <h4>RAP - Resistência à Prisão</h4>
+              <span class="badge-severity severity-3">3 ⭐</span>
+            </div>
+            <p class="crime-article">Resistência à Prisão</p>
+          </div>
+
+          <div class="crime-card" data-severity="3">
+            <div class="crime-header">
+              <h4>APP - Apologia ao Crime</h4>
+              <span class="badge-severity severity-3">3 ⭐</span>
+            </div>
+            <p class="crime-article">Apologia ao Crime</p>
+          </div>
+
+          <div class="crime-card" data-severity="3">
+            <div class="crime-header">
+              <h4>TDD - Tráfico de Drogas</h4>
+              <span class="badge-severity severity-3">3 ⭐</span>
+            </div>
+            <p class="crime-article">Artigo 33</p>
+          </div>
+
+          <div class="crime-card" data-severity="3">
+            <div class="crime-header">
+              <h4>PIA - Porte Ilegal de Armas</h4>
+              <span class="badge-severity severity-3">3 ⭐</span>
+            </div>
+            <p class="crime-article">Porte Ilegal de Armas</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Crimes de 4 Estrelas -->
+      <div class="crime-category">
+        <div class="category-header">
+          <h3><span class="stars">⭐⭐⭐⭐</span> Crimes de 4 Estrelas</h3>
+          <span class="crime-count">5 crimes</span>
+        </div>
+        <div class="crimes-grid">
+          <div class="crime-card" data-severity="4">
+            <div class="crime-header">
+              <h4>TDH - Tentativa de Homicídio</h4>
+              <span class="badge-severity severity-4">4 ⭐</span>
+            </div>
+            <p class="crime-article">Artigo 121</p>
+          </div>
+
+          <div class="crime-card" data-severity="4">
+            <div class="crime-header">
+              <h4>TDA - Tráfico de Armas</h4>
+              <span class="badge-severity severity-4">4 ⭐</span>
+            </div>
+            <p class="crime-article">Artigo 18</p>
+          </div>
+
+          <div class="crime-card" data-severity="4">
+            <div class="crime-header">
+              <h4>ADA - Abuso de Autoridade</h4>
+              <span class="badge-severity severity-4">4 ⭐</span>
+            </div>
+            <p class="crime-article">Artigo 4</p>
+          </div>
+
+          <div class="crime-card" data-severity="4">
+            <div class="crime-header">
+              <h4>LDD - Lavagem de Dinheiro</h4>
+              <span class="badge-severity severity-4">4 ⭐</span>
+            </div>
+            <p class="crime-article">Lavagem de Dinheiro</p>
+          </div>
+
+          <div class="crime-card" data-severity="4">
+            <div class="crime-header">
+              <h4>ODSF - Obtenção de $ Sujo/Falso</h4>
+              <span class="badge-severity severity-4">4 ⭐</span>
+            </div>
+            <p class="crime-article">Obtenção de Dinheiro Sujo/Falso</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Crimes de 5 Estrelas -->
+      <div class="crime-category">
+        <div class="category-header">
+          <h3><span class="stars">⭐⭐⭐⭐⭐</span> Crimes de 5 Estrelas</h3>
+          <span class="crime-count">6 crimes</span>
+        </div>
+        <div class="crimes-grid">
+          <div class="crime-card" data-severity="5">
+            <div class="crime-header">
+              <h4>Desacato</h4>
+              <span class="badge-severity severity-5">5 ⭐</span>
+            </div>
+            <p class="crime-article">Artigo 331</p>
+          </div>
+
+          <div class="crime-card" data-severity="5">
+            <div class="crime-header">
+              <h4>Suborno</h4>
+              <span class="badge-severity severity-5">5 ⭐</span>
+            </div>
+            <p class="crime-article">Artigo 363</p>
+          </div>
+
+          <div class="crime-card" data-severity="5">
+            <div class="crime-header">
+              <h4>Corrupção</h4>
+              <span class="badge-severity severity-5">5 ⭐</span>
+            </div>
+            <p class="crime-article">Artigo 333</p>
+          </div>
+
+          <div class="crime-card" data-severity="5">
+            <div class="crime-header">
+              <h4>Estelionato</h4>
+              <span class="badge-severity severity-5">5 ⭐</span>
+            </div>
+            <p class="crime-article">Artigo 171</p>
+          </div>
+
+          <div class="crime-card" data-severity="5">
+            <div class="crime-header">
+              <h4>AAP - Atentado ao Poder</h4>
+              <span class="badge-severity severity-5">5 ⭐</span>
+            </div>
+            <p class="crime-article">Atentado ao Poder</p>
+          </div>
+
+          <div class="crime-card" data-severity="5">
+            <div class="crime-header">
+              <h4>RDVE - Roubo de Veículo Emergencial</h4>
+              <span class="badge-severity severity-5">5 ⭐</span>
+            </div>
+            <p class="crime-article">Roubo de Veículo Emergencial</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Crimes de 6 Estrelas -->
+      <div class="crime-category">
+        <div class="category-header">
+          <h3><span class="stars">⭐⭐⭐⭐⭐⭐</span> Crimes de 6 Estrelas</h3>
+          <span class="crime-count">6 crimes</span>
+        </div>
+        <div class="crimes-grid">
+          <div class="crime-card" data-severity="6">
+            <div class="crime-header">
+              <h4>Homicídio</h4>
+              <span class="badge-severity severity-6">6 ⭐</span>
+            </div>
+            <p class="crime-article">Artigo 121</p>
+          </div>
+
+          <div class="crime-card" data-severity="6">
+            <div class="crime-header">
+              <h4>FAC - Faccionado</h4>
+              <span class="badge-severity severity-6">6 ⭐</span>
+            </div>
+            <p class="crime-article">Faccionado</p>
+          </div>
+
+          <div class="crime-card" data-severity="6">
+            <div class="crime-header">
+              <h4>Sequestro</h4>
+              <span class="badge-severity severity-6">6 ⭐</span>
+            </div>
+            <p class="crime-article">Artigo 148</p>
+          </div>
+
+          <div class="crime-card" data-severity="6">
+            <div class="crime-header">
+              <h4>Racismo</h4>
+              <span class="badge-severity severity-6">6 ⭐</span>
+            </div>
+            <p class="crime-article">Racismo</p>
+          </div>
+
+          <div class="crime-card" data-severity="6">
+            <div class="crime-header">
+              <h4>Assédio</h4>
+              <span class="badge-severity severity-6">6 ⭐</span>
+            </div>
+            <p class="crime-article">Assédio</p>
+          </div>
+
+          <div class="crime-card" data-severity="6">
+            <div class="crime-header">
+              <h4>DPOS - Discriminação por Orientação Sexual</h4>
+              <span class="badge-severity severity-6">6 ⭐</span>
+            </div>
+            <p class="crime-article">Discriminação por Orientação Sexual</p>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© Polícia Federal - Servidor 11</div>
+  </footer>
+
+  <script src="js/navbar.js"></script>
+  <script src="js/codigo-penal.js"></script>
+</body>
+</html>
+
