@@ -22,6 +22,7 @@
             <li><a href="equipamento.html" data-page="equipamento">Equipamento</a></li>
             <li><a href="codigo-penal.html" data-page="codigo">Código Penal</a></li>
             <li><a href="comandos.html" data-page="comandos">Comandos</a></li>
+            <li><a href="servico.html" data-page="servico">Serviço</a></li>
             <li><a href="biblia-rp.html" data-page="biblia">Bíblia RP</a></li>
           </ul>
         </nav>
