@@ -1,391 +1,114 @@
-/* Estilos específicos para a página de Comandos */
-
-.comandos-section {
-  padding: 28px 0;
+.comandos-section{padding:12px 0 24px}
+.comandos-header-section{margin:8px 0 24px}
+.comandos-header-section h3{
+  margin:0 0 6px;
+  font-family:var(--font-serif);
+  font-size:28px;
+  font-weight:600;
 }
-
-.page-header {
-  text-align: center;
-  margin-bottom: 40px;
+.comando-category{margin-bottom:32px}
+.category-title{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom:16px;
+  padding-left:14px;
+  border-left:3px solid var(--gold);
 }
-
-.page-header h2 {
-  font-size: 36px;
-  margin: 0 0 8px;
-  background: linear-gradient(135deg, #fff 0%, var(--police-yellow) 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  font-weight: 800;
+.category-title i{color:var(--gold);width:20px;text-align:center}
+.category-title h4{
+  margin:0;
+  font-family:var(--font-serif);
+  font-size:24px;
+  font-weight:600;
 }
-
-.page-header .muted {
-  font-size: 15px;
-  margin-bottom: 24px;
-  display: block;
+.comandos-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+  gap:12px;
 }
-
-/* Campo de busca */
-.search-container {
-  position: relative;
-  max-width: 500px;
-  margin: 0 auto;
+.comando-card{
+  background:var(--surface);
+  padding:16px;
+  border-radius:var(--radius);
+  border:1px solid var(--line);
+  transition:border-color var(--ease);
 }
-
-.search-container i {
-  position: absolute;
-  left: 16px;
-  top: 50%;
-  transform: translateY(-50%);
-  color: var(--muted);
-  font-size: 16px;
+.comando-card:hover{border-color:rgba(198,161,91,0.45)}
+.comando-card.hidden{display:none}
+.comando-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  margin-bottom:10px;
+  flex-wrap:wrap;
 }
-
-#search-comandos {
-  width: 100%;
-  padding: 14px 16px 14px 48px;
-  border-radius: 12px;
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0.01) 100%);
-  color: var(--text);
-  font-size: 15px;
-  transition: all 0.2s ease;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+.comando-syntax{
+  font-family:"Courier New",monospace;
+  font-size:14px;
+  font-weight:700;
+  color:var(--gold);
+  background:var(--bg);
+  padding:6px 10px;
+  border-radius:6px;
+  border:1px solid var(--line);
+  min-width:0;
+  max-width:100%;
+  overflow-wrap:anywhere;
 }
-
-#search-comandos:focus {
-  outline: none;
-  border-color: var(--police-yellow);
-  background: rgba(255, 255, 255, 0.05);
-  box-shadow: 0 4px 16px rgba(255, 209, 102, 0.2);
+.badge-req{
+  padding:4px 8px;
+  border-radius:999px;
+  border:1px solid var(--line);
+  background:var(--bg);
+  color:var(--text);
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:0.04em;
+  text-transform:uppercase;
 }
-
-#search-comandos::placeholder {
-  color: var(--muted);
+.comando-desc{margin:0 0 12px;font-size:15px;line-height:1.6}
+.comando-example{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  flex-wrap:wrap;
+  padding:10px 12px;
+  background:var(--bg);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
 }
-
-/* Info Box */
-.info-box {
-  display: flex;
-  gap: 20px;
-  align-items: flex-start;
-  padding: 24px;
-  background: linear-gradient(135deg, rgba(14, 165, 164, 0.08) 0%, rgba(14, 165, 164, 0.02) 100%);
-  border-left: 4px solid var(--accent);
-  border-radius: 12px;
-  margin-bottom: 48px;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+.example-label{
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:0.06em;
+  text-transform:uppercase;
+  color:var(--muted);
 }
-
-.info-icon {
-  font-size: 36px;
-  min-width: 48px;
-  text-align: center;
+.comando-example code{
+  font-family:"Courier New",monospace;
+  color:var(--info);
+  font-weight:700;
+  min-width:0;
+  max-width:100%;
+  overflow-wrap:anywhere;
 }
-
-.info-content h3 {
-  margin: 0 0 8px;
-  font-size: 20px;
-  color: var(--accent);
-  font-weight: 700;
+.comando-note{
+  display:flex;
+  align-items:flex-start;
+  gap:8px;
+  margin-top:10px;
+  color:var(--muted);
+  font-size:14px;
 }
+.comando-note i{color:var(--info);margin-top:3px}
+.no-results{text-align:center;padding:40px 16px;color:var(--muted)}
+.no-results i{font-size:28px;margin-bottom:12px;color:var(--gold)}
+.no-results h3{margin:0 0 8px;font-family:var(--font-serif);font-size:28px;color:var(--text)}
+.no-results p{margin:0}
 
-.info-content p {
-  margin: 0;
-  line-height: 1.7;
-  color: rgba(230, 238, 248, 0.95);
+@media(max-width:768px){
+  .comandos-grid{grid-template-columns:1fr}
+  .comando-header,.category-title{align-items:flex-start}
 }
-
-/* Comandos Header Section */
-.comandos-header-section {
-  text-align: center;
-  margin-bottom: 32px;
-  padding-bottom: 20px;
-  border-bottom: 2px solid rgba(255, 209, 102, 0.1);
-}
-
-.comandos-header-section h3 {
-  margin: 0 0 8px;
-  font-size: 24px;
-  color: var(--text);
-  font-weight: 700;
-}
-
-.subtitle {
-  margin: 0;
-  color: var(--muted);
-  font-size: 14px;
-}
-
-/* Categorias de Comandos */
-.comando-category {
-  margin-bottom: 48px;
-}
-
-.category-title {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  margin-bottom: 20px;
-  padding: 16px 20px;
-  background: linear-gradient(135deg, rgba(255, 209, 102, 0.1) 0%, rgba(255, 209, 102, 0.03) 100%);
-  border-left: 4px solid var(--police-yellow);
-  border-radius: 10px;
-}
-
-.category-title i {
-  font-size: 24px;
-  color: var(--police-yellow);
-}
-
-.category-title h4 {
-  margin: 0;
-  font-size: 20px;
-  color: var(--text);
-  font-weight: 700;
-}
-
-/* Grid de Comandos */
-.comandos-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-  gap: 16px;
-}
-
-.comando-card {
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.04) 0%, rgba(255, 255, 255, 0.01) 100%);
-  padding: 20px;
-  border-radius: 12px;
-  border: 1px solid rgba(255, 255, 255, 0.06);
-  transition: all 0.3s ease;
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
-  position: relative;
-  overflow: hidden;
-}
-
-.comando-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 3px;
-  height: 100%;
-  background: linear-gradient(180deg, var(--police-yellow), transparent);
-  transform: scaleY(0);
-  transition: transform 0.3s ease;
-}
-
-.comando-card:hover {
-  border-color: rgba(255, 209, 102, 0.3);
-  background: linear-gradient(135deg, rgba(255, 209, 102, 0.06) 0%, rgba(255, 255, 255, 0.02) 100%);
-  transform: translateY(-2px);
-  box-shadow: 0 4px 20px rgba(255, 209, 102, 0.15);
-}
-
-.comando-card:hover::before {
-  transform: scaleY(1);
-}
-
-.comando-card.hidden {
-  display: none;
-}
-
-/* Header do Card */
-.comando-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  margin-bottom: 12px;
-  flex-wrap: wrap;
-}
-
-.comando-syntax {
-  font-family: 'Courier New', monospace;
-  font-size: 14px;
-  font-weight: 700;
-  color: var(--police-yellow);
-  background: rgba(255, 209, 102, 0.1);
-  padding: 6px 12px;
-  border-radius: 6px;
-  border: 1px solid rgba(255, 209, 102, 0.2);
-  flex: 1;
-  min-width: 150px;
-}
-
-/* Badges de Requisito */
-.badge-req {
-  padding: 4px 10px;
-  border-radius: 6px;
-  font-size: 11px;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
-  white-space: nowrap;
-}
-
-.comando-card:has(.badge-req:contains('Básico')) .badge-req {
-  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
-  color: #fff;
-}
-
-.comando-card .badge-req {
-  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
-  color: #fff;
-}
-
-.comando-card:has(.badge-req:contains('Autoridade')) .badge-req,
-.comando-card:has(.badge-req:contains('Rank')) .badge-req {
-  background: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
-  color: #fff;
-}
-
-.comando-card:has(.badge-req:contains('Veículo')) .badge-req {
-  background: linear-gradient(135deg, #8b5cf6 0%, #7c3aed 100%);
-  color: #fff;
-}
-
-/* Descrição */
-.comando-desc {
-  margin: 0 0 12px;
-  color: rgba(230, 238, 248, 0.9);
-  font-size: 14px;
-  line-height: 1.6;
-}
-
-/* Exemplo */
-.comando-example {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  padding: 10px 12px;
-  background: rgba(0, 0, 0, 0.3);
-  border-radius: 8px;
-  margin-top: 12px;
-  border: 1px solid rgba(255, 255, 255, 0.05);
-}
-
-.example-label {
-  font-size: 11px;
-  color: var(--muted);
-  text-transform: uppercase;
-  font-weight: 600;
-  letter-spacing: 0.5px;
-}
-
-.comando-example code {
-  font-family: 'Courier New', monospace;
-  font-size: 13px;
-  color: var(--accent);
-  font-weight: 600;
-}
-
-/* Nota/Info */
-.comando-note {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  margin-top: 10px;
-  padding: 8px 12px;
-  background: rgba(14, 165, 164, 0.08);
-  border-radius: 6px;
-  border-left: 3px solid var(--accent);
-}
-
-.comando-note i {
-  color: var(--accent);
-  font-size: 14px;
-}
-
-.comando-note span {
-  font-size: 12px;
-  color: rgba(230, 238, 248, 0.85);
-  font-style: italic;
-}
-
-/* Mensagem de sem resultados */
-.no-results {
-  text-align: center;
-  padding: 60px 20px;
-  color: var(--muted);
-}
-
-.no-results i {
-  font-size: 56px;
-  margin-bottom: 20px;
-  opacity: 0.3;
-}
-
-.no-results h3 {
-  margin: 0 0 12px;
-  font-size: 22px;
-  color: var(--text);
-}
-
-.no-results p {
-  margin: 0;
-  font-size: 15px;
-}
-
-/* Responsivo */
-@media (max-width: 768px) {
-  body, html {
-    overflow-x: hidden;
-    max-width: 100vw;
-  }
-
-  .comandos-section {
-    width: 100%;
-    max-width: 100vw;
-    overflow-x: hidden;
-  }
-
-  .comandos-grid {
-    grid-template-columns: 1fr;
-    width: 100%;
-  }
-
-  .page-header h2 {
-    font-size: 28px;
-    word-wrap: break-word;
-  }
-
-  .search-container {
-    max-width: 100%;
-    padding: 0 12px;
-  }
-
-  .info-box {
-    flex-direction: column;
-    gap: 12px;
-    width: 100%;
-    max-width: 100%;
-  }
-
-  .info-icon {
-    font-size: 28px;
-  }
-
-  .comando-card {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  .comando-header {
-    flex-direction: column;
-    align-items: flex-start;
-    width: 100%;
-  }
-
-  .comando-syntax {
-    width: 100%;
-    font-size: 13px;
-  }
-
-  .category-title {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 8px;
-  }
-}
-

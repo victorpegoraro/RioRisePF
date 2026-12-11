@@ -5,18 +5,22 @@
   
   // HTML da navbar (inline para funcionar sem servidor)
   const navbarHTML = `
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
     <header class="site-header">
       <div class="container header-inner">
-        <div class="brand">
-          <div class="logo" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></div>
-          <h1>Polícia Federal - Servidor 11</h1>
-        </div>
-        <button class="mobile-menu-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <a class="brand" href="index.html">
+          <span class="logo" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></span>
+          <span class="brand-text">
+            <h1>Polícia Federal</h1>
+            <p class="brand-meta">Servidor 11</p>
+          </span>
+        </a>
+        <button class="mobile-menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal">
           <span class="hamburger"></span>
           <span class="hamburger"></span>
           <span class="hamburger"></span>
         </button>
-        <nav class="main-nav">
+        <nav class="main-nav" id="menu-principal" aria-label="Principal">
           <ul class="nav-list">
             <li><a href="index.html" data-page="index">Início</a></li>
             <li><a href="equipamento.html" data-page="equipamento">Equipamento</a></li>
@@ -30,16 +34,15 @@
     </header>
   `;
   
-  // Cria um container temporário
   const temp = document.createElement('div');
   temp.innerHTML = navbarHTML;
-  
-  // Insere a navbar no início do body
-  document.body.insertBefore(temp.firstElementChild, document.body.firstChild);
+  const fragment = document.createDocumentFragment();
+  while (temp.firstChild) fragment.appendChild(temp.firstChild);
+  document.body.insertBefore(fragment, document.body.firstChild);
   
   // Marca a página ativa na navegação
   if(currentPage) {
-    const activeLink = document.querySelector(`[data-page="${currentPage}"]`);
+    const activeLink = document.querySelector(`.nav-list a[data-page="${currentPage}"]`);
     if(activeLink) {
       activeLink.classList.add('active');
     }
@@ -91,7 +94,8 @@
     mobileMenuToggle.addEventListener('click', () => {
       const isExpanded = mobileMenuToggle.getAttribute('aria-expanded') === 'true';
       
-      mobileMenuToggle.setAttribute('aria-expanded', !isExpanded);
+      mobileMenuToggle.setAttribute('aria-expanded', String(!isExpanded));
+      mobileMenuToggle.setAttribute('aria-label', isExpanded ? 'Abrir menu' : 'Fechar menu');
       mobileMenuToggle.classList.toggle('active');
       mainNav.classList.toggle('active');
       body.classList.toggle('menu-open');
@@ -105,6 +109,7 @@
         mainNav.classList.remove('active');
         body.classList.remove('menu-open');
         mobileMenuToggle.setAttribute('aria-expanded', 'false');
+        mobileMenuToggle.setAttribute('aria-label', 'Abrir menu');
       });
     });
 
@@ -115,6 +120,7 @@
         mainNav.classList.remove('active');
         body.classList.remove('menu-open');
         mobileMenuToggle.setAttribute('aria-expanded', 'false');
+        mobileMenuToggle.setAttribute('aria-label', 'Abrir menu');
       }
     });
 
@@ -125,6 +131,7 @@
         mainNav.classList.remove('active');
         body.classList.remove('menu-open');
         mobileMenuToggle.setAttribute('aria-expanded', 'false');
+        mobileMenuToggle.setAttribute('aria-label', 'Abrir menu');
       }
     });
   }

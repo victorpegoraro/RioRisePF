@@ -2,90 +2,116 @@
 <html lang="pt-BR">
   <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Polícia Federal - Servidor 11</title>
   <link rel="stylesheet" href="css/style.css">
-  <!-- Font Awesome CDN (free icons) -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 </head>
 <body data-page="index">
-  <!-- Navbar será carregada aqui dinamicamente -->
 
-  <main class="hero">
-    <div class="container hero-inner">
-      <div class="hero-content">
-        <h2>Bem-vindo à Polícia Federal Rio Rise</h2>
-        <p class="lead">Esta é a página informativa da Polícia Federal do Servidor 11. Aqui você encontrará as regras, regulamentos e informações oficiais da corporação.</p>
+  <main id="conteudo">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow">Polícia Federal · Servidor 11</p>
+          <h2>Bem-vindo à Polícia Federal Rio Rise</h2>
+          <p class="lead">Esta é a página informativa da Polícia Federal do Servidor 11. Aqui você encontrará as regras, regulamentos e informações oficiais da corporação.</p>
+        </div>
       </div>
-    </div>
+    </section>
+
+    <section class="container portal-section" aria-labelledby="consulta-titulo">
+      <h2 class="section-title" id="consulta-titulo">Consulta</h2>
+      <div class="portal-grid">
+        <a class="portal-card" href="equipamento.html">
+          <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+          <h3>Equipamento</h3>
+          <p>Permissões e arsenal por cargo da corporação.</p>
+        </a>
+        <a class="portal-card" href="codigo-penal.html">
+          <i class="fa-solid fa-scale-balanced" aria-hidden="true"></i>
+          <h3>Código Penal</h3>
+          <p>Infrações e punições de referência do servidor.</p>
+        </a>
+        <a class="portal-card" href="comandos.html">
+          <i class="fa-solid fa-terminal" aria-hidden="true"></i>
+          <h3>Comandos</h3>
+          <p>Atalhos e funções usadas em serviço.</p>
+        </a>
+        <a class="portal-card" href="servico.html">
+          <i class="fa-solid fa-building-shield" aria-hidden="true"></i>
+          <h3>Serviço</h3>
+          <p>Turnos, QTH e responsabilidades da guarnição.</p>
+        </a>
+        <a class="portal-card" href="biblia-rp.html">
+          <i class="fa-solid fa-book" aria-hidden="true"></i>
+          <h3>Bíblia RP</h3>
+          <p>Regras gerais de roleplay e conduta.</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="container regras-section">
+      <div class="regras-header">
+        <p class="eyebrow">Regulamento</p>
+        <h2>Regras da Polícia Federal</h2>
+      </div>
+
+      <div class="regra-card destaque">
+        <div class="regra-icon" aria-hidden="true"><i class="fa-solid fa-clock"></i></div>
+        <div class="regra-content">
+          <h3>Horário de Trabalho</h3>
+          <p>O turno de trabalho é das <strong>08:00 às 00:00</strong>, durante este período cada funcionário deve estar de serviço e com uniforme.</p>
+          <p>O intervalo é das <strong>12:00 às 13:00</strong>. Os turnos podem ser divididos.</p>
+        </div>
+      </div>
+
+      <div class="capitulo-divider">
+        <h3>Capítulo 1. Disposições Gerais</h3>
+      </div>
+
+      <div class="regras-list">
+        <div class="regra-item">
+          <div class="regra-numero">1.1</div>
+          <div class="regra-texto">
+            <p>Todos os funcionários do departamento de polícia devem conhecer e seguir estas regras.</p>
+          </div>
+        </div>
+
+        <div class="regra-item">
+          <div class="regra-numero">1.2</div>
+          <div class="regra-texto">
+            <p>Por violação dos artigos descritos nas regras, os funcionários podem sofrer as seguintes penalidades:</p>
+            <ul class="sancoes-list">
+              <li><span class="badge-sancao leve">Aviso</span></li>
+              <li><span class="badge-sancao media">Repreensão</span></li>
+              <li><span class="badge-sancao grave">Demissão</span></li>
+              <li><span class="badge-sancao gravissima">Demissão com lista negra</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="regra-item">
+          <div class="regra-numero">1.3</div>
+          <div class="regra-texto">
+            <p>Todo funcionário tem o direito de apelar de sua punição.</p>
+          </div>
+        </div>
+
+        <div class="regra-item">
+          <div class="regra-numero">1.4</div>
+          <div class="regra-texto">
+            <p>Durante o horário de trabalho, todos os funcionários devem estar uniformizados. Pode-se solicitar folga aos líderes ou subordinados da organização.</p>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
-  <!-- Regras da Polícia -->
-  <section class="container regras-section">
-    <div class="regras-header">
-      <h2>📋 Regras da Polícia Federal</h2>
-    </div>
-
-    <div class="regra-card destaque">
-      <div class="regra-icon">⏰</div>
-      <div class="regra-content">
-        <h3>Horário de Trabalho</h3>
-        <p>O turno de trabalho é das <strong>08:00 às 00:00</strong>, durante este período cada funcionário deve estar de serviço e uniformizado.</p>
-      </div>
-    </div>
-
-    <div class="regra-card">
-      <div class="regra-icon">⚖️</div>
-      <div class="regra-content">
-        <h3>Autoridade e Disciplina</h3>
-        <p>O líder e os subordinados da organização têm o direito de reportar à administração ou aplicar medidas disciplinares de forma independente ao detectar um infrator.</p>
-      </div>
-    </div>
-
-    <div class="capitulo-divider">
-      <h3>📖 Capítulo 1 - Disposições Gerais</h3>
-    </div>
-
-    <div class="regras-list">
-      <div class="regra-item">
-        <div class="regra-numero">1.1</div>
-        <div class="regra-texto">
-          <p>Todos os funcionários do departamento de polícia devem <strong>conhecer e seguir estas regulamentações</strong>.</p>
-        </div>
-      </div>
-
-      <div class="regra-item">
-        <div class="regra-numero">1.2</div>
-        <div class="regra-texto">
-          <p>Por violações dos artigos descritos nas regras, os funcionários podem enfrentar as seguintes sanções:</p>
-          <ul class="sancoes-list">
-            <li><span class="badge-sancao leve">Advertência</span></li>
-            <li><span class="badge-sancao media">Repreensão</span></li>
-            <li><span class="badge-sancao grave">Demissão</span></li>
-            <li><span class="badge-sancao gravissima">Demissão + Lista Negra</span></li>
-          </ul>
-        </div>
-      </div>
-
-      <div class="regra-item">
-        <div class="regra-numero">1.3</div>
-        <div class="regra-texto">
-          <p>Todo funcionário tem o <strong>direito de apelar</strong> sua punição.</p>
-        </div>
-      </div>
-
-      <div class="regra-item">
-        <div class="regra-numero">1.4</div>
-        <div class="regra-texto">
-          <p>Durante o horário de trabalho, todos os funcionários devem estar <strong>uniformizados</strong>. Pode-se solicitar folga aos líderes ou subordinados da organização.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <footer class="site-footer">
-    <div class="container">
-      <small>© Polícia Federal - Servidor 11</small>
+    <div class="container footer-inner">
+      <p class="footer-brand">Polícia Federal</p>
+      <p class="footer-meta">Servidor 11</p>
     </div>
   </footer>
 

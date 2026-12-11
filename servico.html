@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Serviço - Polícia Federal Servidor 11</title>
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/servico.css">
@@ -11,16 +11,16 @@
 <body data-page="servico">
   <!-- Navbar será carregada aqui dinamicamente -->
 
-  <main class="container">
+  <main id="conteudo" class="container">
     <section class="servico-section">
       <div class="page-header">
-        <h2>🎯 Serviço</h2>
+        <p class="eyebrow">Polícia Federal · Servidor 11</p>
+        <h2>Serviço</h2>
         <p class="subtitle">Organização de turnos e responsabilidades por QTH</p>
       </div>
 
-      <!-- Info Box Principal -->
       <div class="info-box destaque">
-        <div class="info-icon">⚠️</div>
+        <div class="info-icon" aria-hidden="true"><i class="fa-solid fa-triangle-exclamation"></i></div>
         <div class="info-content">
           <h3>Organização do Turno</h3>
           <p><strong>Delegado</strong> irá designar a guarnição no início do turno, sendo o <strong>líder da guarnição o Escrivão</strong>. A equipe designada (Tático, Agente e GM) deverão se dirigir e responder ao escrivão responsável pelo turno do QTH.</p>
@@ -30,28 +30,28 @@
       <!-- Regras Gerais -->
       <div class="regras-gerais">
         <div class="regra-item">
-          <div class="regra-icon">👮</div>
+          <div class="regra-icon" aria-hidden="true"><i class="fa-solid fa-user-tie"></i></div>
           <div class="regra-texto">
             <strong>Escrivão</strong> será responsável pelas operações, rádio e designar as funções da equipe do QTH
           </div>
         </div>
 
         <div class="regra-item">
-          <div class="regra-icon">🛡️</div>
+          <div class="regra-icon" aria-hidden="true"><i class="fa-solid fa-shield-halved"></i></div>
           <div class="regra-texto">
             <strong>Tático, Agente e GM</strong> - Cumprir funções designada do turno
           </div>
         </div>
 
         <div class="regra-item importante">
-          <div class="regra-icon">🚫</div>
+          <div class="regra-icon" aria-hidden="true"><i class="fa-solid fa-ban"></i></div>
           <div class="regra-texto">
             <strong>Está terminantemente proibido abandonar sua guarnição.</strong> Possíveis necessidades comunicar o escrivão responsável pela guarnição.
           </div>
         </div>
 
         <div class="regra-item">
-          <div class="regra-icon">🚪</div>
+          <div class="regra-icon" aria-hidden="true"><i class="fa-solid fa-door-open"></i></div>
           <div class="regra-texto">
             Para sair do QTH falar com <strong>Escrivão responsável</strong> e depois finalizar turno na DP.
           </div>
@@ -60,7 +60,7 @@
 
       <!-- Divisor -->
       <div class="capitulo-divider">
-        <h3>📍 QTH - Postos de Trabalho</h3>
+        <h3>QTH - Postos de Trabalho</h3>
       </div>
 
       <!-- QTH Cards -->
@@ -69,7 +69,7 @@
         <!-- PS - Presídio -->
         <div class="qth-card">
           <div class="qth-header">
-            <div class="qth-icon">🏢</div>
+            <div class="qth-icon" aria-hidden="true"><i class="fa-solid fa-building"></i></div>
             <div>
               <h3>PS - Presídio</h3>
               <span class="qth-badge">Segurança Máxima</span>
@@ -129,7 +129,7 @@
         <!-- HP - Hospital -->
         <div class="qth-card">
           <div class="qth-header">
-            <div class="qth-icon">🏥</div>
+            <div class="qth-icon" aria-hidden="true"><i class="fa-solid fa-hospital"></i></div>
             <div>
               <h3>HP - Hospital</h3>
               <span class="qth-badge health">Saúde & Segurança</span>
@@ -186,13 +186,13 @@
           </div>
         </div>
 
-        <!-- RDV - Rodoviária -->
+        <!-- MDM - Mídia de Massa -->
         <div class="qth-card">
           <div class="qth-header">
-            <div class="qth-icon">🚌</div>
+            <div class="qth-icon" aria-hidden="true"><i class="fa-solid fa-tower-broadcast"></i></div>
             <div>
-              <h3>RDV - Rodoviária</h3>
-              <span class="qth-badge transport">Transporte Público</span>
+              <h3>MDM - Mídia de Massa</h3>
+              <span class="qth-badge media">Comunicação</span>
             </div>
           </div>
           
@@ -206,7 +206,7 @@
                 <li>Líder de guarnição</li>
                 <li>Responder rádio</li>
                 <li>Anúncia abordagem</li>
-                <li>Manter rodoviária segura e funcional para fluxo de trabalhadores</li>
+                <li>Manter a mídia de massa segura e funcional para fluxo de trabalhadores</li>
               </ul>
             </div>
 
@@ -249,7 +249,7 @@
         <!-- DP - Recepção -->
         <div class="qth-card">
           <div class="qth-header">
-            <div class="qth-icon">🏛️</div>
+            <div class="qth-icon" aria-hidden="true"><i class="fa-solid fa-landmark"></i></div>
             <div>
               <h3>DP - Recepção</h3>
               <span class="qth-badge station">Delegacia</span>
@@ -310,7 +310,7 @@
         <!-- PTR - Patrulha -->
         <div class="qth-card">
           <div class="qth-header">
-            <div class="qth-icon">🚔</div>
+            <div class="qth-icon" aria-hidden="true"><i class="fa-solid fa-car-side"></i></div>
             <div>
               <h3>PTR - Patrulha</h3>
               <span class="qth-badge patrol">Patrulhamento</span>
@@ -378,7 +378,10 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container">© Polícia Federal - Servidor 11</div>
+    <div class="container footer-inner">
+      <p class="footer-brand">Polícia Federal</p>
+      <p class="footer-meta">Servidor 11</p>
+    </div>
   </footer>
 
   <script src="js/navbar.js"></script>
